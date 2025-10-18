@@ -1,0 +1,187 @@
+import { Resume } from '@/types/resume';
+
+export const resumeData: Resume = {
+  personalInfo: {
+    name: "John Doe",
+    title: "Full Stack Developer",
+    email: "john.doe@example.com",
+    phone: "+1 (555) 123-4567",
+    location: "San Francisco, CA",
+    website: "https://johndoe.dev",
+    linkedin: "https://linkedin.com/in/johndoe",
+    github: "https://github.com/johndoe",
+    summary: "Passionate full-stack developer with 5+ years of experience building scalable web applications. Proficient in React, Node.js, TypeScript, and cloud technologies. Strong problem-solving skills and a keen eye for user experience.",
+  },
+  experience: [
+    {
+      id: "exp1",
+      company: "Tech Innovations Inc.",
+      position: "Senior Full Stack Developer",
+      startDate: "2022-03",
+      endDate: "2024-10",
+      location: "San Francisco, CA",
+      description: [
+        "Led development of a microservices-based platform serving 100k+ daily users",
+        "Improved application performance by 40% through optimization of database queries and caching strategies",
+        "Mentored junior developers and conducted code reviews to maintain high code quality",
+        "Implemented CI/CD pipelines using GitHub Actions and Docker",
+      ],
+      technologies: ["React", "Node.js", "TypeScript", "PostgreSQL", "AWS", "Docker"],
+    },
+    {
+      id: "exp2",
+      company: "Digital Solutions LLC",
+      position: "Full Stack Developer",
+      startDate: "2020-06",
+      endDate: "2022-02",
+      location: "Austin, TX",
+      description: [
+        "Developed and maintained multiple client-facing web applications using React and Node.js",
+        "Collaborated with UX designers to implement responsive and accessible user interfaces",
+        "Integrated third-party APIs and payment gateways",
+        "Participated in agile development processes and daily stand-ups",
+      ],
+      technologies: ["React", "Node.js", "JavaScript", "MongoDB", "Express.js"],
+    },
+    {
+      id: "exp3",
+      company: "StartUp Ventures",
+      position: "Junior Developer",
+      startDate: "2019-01",
+      endDate: "2020-05",
+      location: "Remote",
+      description: [
+        "Assisted in the development of a SaaS platform for project management",
+        "Wrote unit tests and integration tests to ensure code reliability",
+        "Fixed bugs and implemented new features based on client feedback",
+        "Contributed to documentation and knowledge sharing sessions",
+      ],
+      technologies: ["Vue.js", "Python", "Django", "PostgreSQL", "Git"],
+    },
+  ],
+  education: [
+    {
+      id: "edu1",
+      institution: "University of Technology",
+      degree: "Bachelor of Science",
+      field: "Computer Science",
+      startDate: "2015-09",
+      endDate: "2019-05",
+      location: "Boston, MA",
+      gpa: "3.8",
+      achievements: [
+        "Dean's List for 6 semesters",
+        "President of Computer Science Club",
+        "Graduated Magna Cum Laude",
+      ],
+    },
+  ],
+  skills: [
+    {
+      category: "Frontend",
+      items: ["React", "TypeScript", "Next.js", "Vue.js", "HTML5", "CSS3", "Tailwind CSS", "JavaScript"],
+    },
+    {
+      category: "Backend",
+      items: ["Node.js", "Express.js", "Python", "Django", "PostgreSQL", "MongoDB", "RESTful APIs"],
+    },
+    {
+      category: "Cloud & DevOps",
+      items: ["AWS", "Docker", "CI/CD", "Git", "GitHub Actions", "Linux"],
+    },
+    {
+      category: "Tools & Others",
+      items: ["VS Code", "Figma", "Agile", "Scrum", "Jira", "Slack"],
+    },
+  ],
+  projects: [
+    {
+      id: "proj1",
+      name: "E-Commerce Platform",
+      description: "A full-stack e-commerce platform with user authentication, payment processing, and inventory management. Features include real-time notifications, shopping cart, and order tracking.",
+      technologies: ["Next.js", "TypeScript", "Stripe", "PostgreSQL", "Tailwind CSS"],
+      githubUrl: "https://github.com/johndoe/ecommerce-platform",
+      liveUrl: "https://ecommerce-demo.johndoe.dev",
+      startDate: "2024-08",
+    },
+    {
+      id: "proj2",
+      name: "Task Management App",
+      description: "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
+      technologies: ["React", "Node.js", "Socket.io", "MongoDB", "Material-UI"],
+      githubUrl: "https://github.com/johndoe/task-manager",
+      liveUrl: "https://tasks.johndoe.dev",
+      startDate: "2024-05",
+      endDate: "2024-07",
+    },
+    {
+      id: "proj3",
+      name: "Weather Dashboard",
+      description: "A responsive weather dashboard that displays current conditions, forecasts, and historical data with interactive charts and maps.",
+      technologies: ["Vue.js", "Chart.js", "OpenWeather API", "Leaflet"],
+      githubUrl: "https://github.com/johndoe/weather-dashboard",
+      liveUrl: "https://weather.johndoe.dev",
+      startDate: "2024-02",
+      endDate: "2024-04",
+    },
+  ],
+  certificates: [
+    {
+      id: "cert1",
+      name: "AWS Certified Developer - Associate",
+      issuer: "Amazon Web Services",
+      date: "2023-11",
+      url: "https://aws.amazon.com/certification/",
+    },
+    {
+      id: "cert2",
+      name: "React Advanced Patterns",
+      issuer: "Frontend Masters",
+      date: "2023-06",
+      url: "https://frontendmasters.com/",
+    },
+    {
+      id: "cert3",
+      name: "Professional Cloud Developer",
+      issuer: "Google Cloud",
+      date: "2023-03",
+      url: "https://cloud.google.com/certification",
+    },
+  ],
+  faq: {
+    title: "Frequently Asked Questions",
+    description: "Common questions about my work, availability, and how we can collaborate together.",
+    faqs: [
+      {
+        id: "faq-1",
+        question: "How do I contact you for projects?",
+        answer: "You can reach me through the contact form on this website, or directly via email at john.doe@example.com. I'm also active on LinkedIn and GitHub where you can see more of my work and professional background.",
+      },
+      {
+        id: "faq-2",
+        question: "What technologies do you specialize in?",
+        answer: "I specialize in modern web development technologies including React, Next.js, TypeScript, Node.js, and cloud platforms like AWS and Google Cloud. I have extensive experience with both frontend and backend development, database design, and DevOps practices.",
+      },
+      {
+        id: "faq-3",
+        question: "Are you available for freelance work?",
+        answer: "Yes, I'm available for freelance projects! I typically work on a project basis and can accommodate both short-term and long-term engagements. Feel free to reach out with your project details, and I'll let you know about my current availability and timeline.",
+      },
+      {
+        id: "faq-4",
+        question: "Can you help with technical mentoring?",
+        answer: "Absolutely! I'm passionate about sharing knowledge and helping others grow in their technical careers. I offer mentoring sessions for aspiring developers, code reviews, and technical guidance. Contact me to discuss your specific learning goals.",
+      },
+      {
+        id: "faq-5",
+        question: "What's your typical project timeline?",
+        answer: "Project timelines vary depending on complexity and scope. A simple website might take 2-4 weeks, while a complex web application could take 2-6 months. I'll provide a detailed timeline and milestones during our initial consultation to ensure we're aligned on expectations.",
+      },
+      {
+        id: "faq-6",
+        question: "Do you work with startups or established companies?",
+        answer: "I work with both startups and established companies! I enjoy the fast-paced environment of startups and helping bring new ideas to life, as well as working with larger organizations on complex systems and enterprise solutions. Each brings unique challenges and learning opportunities.",
+      },
+    ],
+  },
+};
